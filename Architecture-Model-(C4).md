@@ -2,7 +2,7 @@
 
 the system consists of a Recommendation Service, which is responsible for providing recommendations based on user requests. The service interacts with two external entities: an External AI Service for AI-based recommendations, and an External Endpoint for additional functionality. 
 
-![image](https://github.com/cuadriante/P1SOA_MY_SERVICE/assets/62965634/9fd6c913-496d-4743-a9e0-8aeaeb1ce8ab)
+![image](https://github.com/cuadriante/P1SOA_MY_SERVICE/assets/62965634/ac67fca6-e65f-4244-9acb-5ea11597bbbf)
 
 
 # Container Diagram 
