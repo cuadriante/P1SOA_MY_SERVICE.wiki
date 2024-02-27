@@ -1,0 +1,3 @@
+The container diagram depicts the internal components of the system and their relationships. The system comprises an API, which serves as the main entry point for handling requests and orchestrating the system's functionality. The API interacts with internal components including an AI Service for AI-related tasks, a Database for storing data, and an External Endpoint for connecting to external services. Additionally, the system interacts with an External Service for additional functionality. 
+
+![image](https://github.com/cuadriante/P1SOA_MY_SERVICE/assets/62965634/c2a4dbac-b8bc-4714-bffa-8e703795f2b3)
