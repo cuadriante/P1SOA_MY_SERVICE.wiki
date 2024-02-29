@@ -10,7 +10,7 @@ FastAPI framework was chosen for developing the web service due to its ease of i
 
 AWS (Amazon Web Services) was utilized to host the system's API, ensuring accessibility to other users.
 
-
+[Connect to AWS](https://github.com/cuadriante/P1SOA_MY_SERVICE/wiki/How-to-connect-to-the-remote-API/_edit)
 
 # Proyect Layout
 
