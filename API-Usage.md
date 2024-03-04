@@ -17,7 +17,7 @@ Error code 400 will be returned if recommendation_of parameter was not introduce
 * Src (source)
 
 Lastly, the "src" parameter determines the source of where the recommendation will come from. There are three options:
-** LOCALDB: Uses a local database with predefined menu and recommendations.
+* * LOCALDB: Uses a local database with predefined menu and recommendations.
 ** OPENAI: Uses the openai api to utilize AI-based recommendations.
 ** EXTERNAL: Uses external endpoints to get the recommendation. 
 
