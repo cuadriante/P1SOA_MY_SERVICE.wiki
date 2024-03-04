@@ -1,5 +1,4 @@
-This will be hosted in aws on the following IP: 3.135.246.160
+This will be hosted in aws on the following IP: 34.208.253.148
 
-Note: the IP might change if there is a problem or the service needs to be restarted. The URL will be updated in such case.
+Note: Communication with the API must be through HTTP
 
-The service is not updated to its last version yet, We expect it to be ready around 2pm tomorrow.
